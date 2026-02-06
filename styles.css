@@ -1,0 +1,86 @@
+/* css/styles.css */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+:root {
+  --emerald: #10b981;
+  --dark: #0a0a0a;
+  --light: #f8fafc;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  line-height: 1.7;
+  background-color: #0a0a0a;
+  color: #e2e8f0;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Navbar */
+.navbar {
+  background: rgba(10, 10, 10, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid #1f2937;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-link {
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-link:hover {
+  color: var(--emerald);
+  transform: translateY(-3px);
+}
+
+/* Hero */
+.hero-bg {
+  background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)), 
+              url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Cards & Sections */
+.section-card {
+  background: #111827;
+  border-radius: 24px;
+  padding: 2.5rem;
+  transition: all 0.4s ease;
+}
+
+.section-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 25px 50px -12px rgb(16 185 129 / 0.15);
+}
+
+/* Skill bars */
+.skill-bar {
+  height: 8px;
+  background: #1f2937;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.skill-progress {
+  height: 100%;
+  background: linear-gradient(90deg, #10b981, #34d399);
+  transition: width 1.5s ease-in-out;
+}
+
+/* Footer */
+footer {
+  background: #020617;
+  border-top: 1px solid #1e2937;
+}

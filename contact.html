@@ -1,0 +1,67 @@
+<section class="py-24 bg-[#0a0a0a]">
+  <div class="max-w-4xl mx-auto px-6">
+    <h2 class="text-5xl font-bold text-center mb-6 text-emerald-400">Let's Connect</h2>
+    <p class="text-center text-xl text-gray-300 mb-16 max-w-3xl mx-auto">
+      Whether you want to discuss a project, offer an internship opportunity, share advice, or just say hi — I'm always open to meaningful conversations.
+    </p>
+
+    <div class="grid md:grid-cols-5 gap-12">
+      
+      <div class="md:col-span-2 space-y-10">
+        <div>
+          <h3 class="text-emerald-400 text-2xl mb-6">Get in Touch</h3>
+          <ul class="space-y-5 text-lg">
+            <li class="flex items-center gap-4">
+              <i class="fas fa-envelope text-emerald-400 text-xl"></i>
+              <a href="mailto:attactertonny@gmail.com" class="hover:text-emerald-400 transition">stoicexoego@gmail.com</a>
+            </li>
+            <li class="flex items-center gap-4">
+              <i class="fab fa-instagram text-emerald-400 text-xl"></i>
+              <a href="https://instagram.com/ynnot" target="_blank" class="hover:text-emerald-400 transition">@exotic</a>
+            </li>
+            <li class="flex items-center gap-4">
+              <i class="fas fa-map-marker-alt text-emerald-400 text-xl"></i>
+              <span>Muranga County (Currently based in Kutus, Kirinyaga)</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="section-card bg-black/40 border border-emerald-900/50 p-6">
+          <h4 class="text-emerald-300 mb-4">Social Links</h4>
+          <div class="flex gap-6 text-3xl">
+            <a href="https://instagram.com/ynnot" target="_blank" title="Instagram" class="hover:text-emerald-400 transition"><i class="fab fa-instagram"></i></a>
+            
+            <a href="#" title="Coming soon – GitHub" class="text-gray-600 cursor-not-allowed"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="md:col-span-3">
+        <form id="contactForm" class="space-y-7">
+          <div class="grid grid-cols-2 gap-6">
+            <input type="text" name="name" placeholder="Your Name *" required class="w-full bg-[#111827] border border-gray-700 rounded-xl px-5 py-4 focus:outline-none focus:border-emerald-500 transition">
+            <input type="email" name="email" placeholder="Your Email *" required class="w-full bg-[#111827] border border-gray-700 rounded-xl px-5 py-4 focus:outline-none focus:border-emerald-500 transition">
+          </div>
+
+          <select name="subject" required class="w-full bg-[#111827] border border-gray-700 rounded-xl px-5 py-4 focus:outline-none focus:border-emerald-500 transition">
+            <option value="" disabled selected>Select Subject *</option>
+            <option value="internship">Internship / Job Opportunity</option>
+            <option value="project">Collaboration / Project Idea</option>
+            <option value="advice">Career / Study Advice</option>
+            <option value="general">Just Saying Hi</option>
+            <option value="other">Other</option>
+          </select>
+
+          <div class="relative">
+            <textarea name="message" placeholder="Your Message *" rows="7" required maxlength="800" class="w-full bg-[#111827] border border-gray-700 rounded-xl px-5 py-4 focus:outline-none focus:border-emerald-500 transition"></textarea>
+            <span class="absolute bottom-3 right-4 text-xs text-gray-500" id="charCount">0/800</span>
+          </div>
+
+          <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-500 py-5 rounded-2xl text-xl font-semibold transition duration-300">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
